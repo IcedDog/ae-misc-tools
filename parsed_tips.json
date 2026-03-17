@@ -1,0 +1,1106 @@
+{
+  "active": [
+    {
+      "content": "绘图时按住“空格键”再松开鼠标按钮即可重新定位形状或蒙版。",
+      "images": [],
+      "sender": "Ricardo Cerilo",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l0"
+    },
+    {
+      "content": "像三角形这样具有奇数点的多边形不会均匀旋转，因为图层中心和几何中心不同。您可以创建一个偶数点的形状，然后将点数更改为奇数，这样锚点就能按预期运行。",
+      "images": [],
+      "sender": "Rob Barrett",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l1"
+    },
+    {
+      "content": "创建多边形时，在释放鼠标按钮之前，按向上/向下箭头键可更改点数。",
+      "images": [],
+      "sender": "Rob Barrett",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l2"
+    },
+    {
+      "content": "在选择工具处于活动状态时按住 Alt 并单击蒙版顶点，这将选择该路径上的所有顶点，从而更快地变换整个蒙版。",
+      "images": [],
+      "sender": "Robert Kjettrup",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l3"
+    },
+    {
+      "content": "要快速隐藏不需要的属性并整理时间线，请按住 Alt-Shift 并单击显示的属性名称。",
+      "images": [],
+      "sender": "Robert Kjettrup",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l4"
+    },
+    {
+      "content": "未充分利用的快捷键：“Ctrl-Shift-H”可以隐藏所有图层控件、边界框等。它使视口更加清晰明了，尤其是在存在大量空对象或角色操纵的情况下。n – Ronaldo Amador",
+      "images": [],
+      "sender": "After Effects",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l5"
+    },
+    {
+      "content": "“Ctrl-V”会将复制的图层粘贴到其原始开始时间，但“Ctrl-Alt-V”会将复制的图层粘贴到当前时间。",
+      "images": [],
+      "sender": "Sean Jenkin",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l6"
+    },
+    {
+      "content": "音频快捷键对于音乐创作来说非常实用！选择一个图层，按“L”可调整音阶，按“LL”可调整波形。按“Ctrl-L”可锁定图层。小小的按键能发挥大作用！",
+      "images": [],
+      "sender": "Sherene Strausberg",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l7"
+    },
+    {
+      "content": "按住 Shift 可以对齐图层、当前时间指示器或时间轴中的关键帧。",
+      "images": [],
+      "sender": "simontrickfilmer",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l8"
+    },
+    {
+      "content": "要快速调整合成及其中所有内容的大小，转到“文件 > 脚本 > Scale Composition.jsx”。",
+      "images": [],
+      "sender": "Stav Sobolev",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l9"
+    },
+    {
+      "content": "通过将分针的旋转属性关联到时针，然后在表达式末尾添加“* 60”，实现时钟表指针的自动化运转。",
+      "images": [],
+      "sender": "stcubing",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l10"
+    },
+    {
+      "content": "创建一系列的递次成为父子层级的空对象，以创建多个运动图层，从而可以更自由地创建复杂运动！",
+      "images": [],
+      "sender": "stcubing",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l11"
+    },
+    {
+      "content": "尝试在调整图层上使用混合模式；通过“差异”、“色相”等可以创造出许多非常精彩且意想不到的效果。",
+      "images": [],
+      "sender": "stcubing",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l12"
+    },
+    {
+      "content": "要使用标记在时间轴中快速导航，请将“首选项 > 3D > 摄像机导航”中的数字键行为更改为“转到标记”。现在，您可以按 Shift + 数字来创建标记，相同的数字将跳转到该标记。",
+      "images": [],
+      "sender": "Stefan Gallego",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l13"
+    },
+    {
+      "content": "通过按住 右键 单击并选择“动画文本”子菜单中的属性，可快速将文本动画器应用于文本的突出显示部分。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l14"
+    },
+    {
+      "content": "单击任意属性并将其拖动到“合成”面板中，即可创建一个与表达式关联的文本图层，其中将显示属性名称和相应的值！",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l15"
+    },
+    {
+      "content": "通过将路径连接到空对象，轻松制作路径动画，按住 右键 单击路径属性并选择“创建 > 路径点的空对象控制器”。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l16"
+    },
+    {
+      "content": "您可以进入时间轴图层的“效果”部分，然后在“合成选项”部分添加蒙版，将图层蒙版应用于单个效果。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l17"
+    },
+    {
+      "content": "别忘了在键盘快捷键编辑器中自定义常用的命令，方法是前往“编辑 > 键盘快捷键”。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l18"
+    },
+    {
+      "content": "如果您发现自己重新创建了相同的动画或效果设置，务必从“动画”菜单将它们保存为动画预设！",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l19"
+    },
+    {
+      "content": "您是否不小心关闭或移动了某个面板？可以从“窗口”菜单重置您的工作区！如果工作区名称显示在工具栏中，您也可以双击它。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l20"
+    },
+    {
+      "content": "需要精简项目吗？选择想要保留的合成，然后转到“文件 > 依赖项 > 减少项目”。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l21"
+    },
+    {
+      "content": "请务必将自定义渲染设置保存为模板，以便将来节省时间！",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l22"
+    },
+    {
+      "content": "您可以通过按住 右键 单击并选择“重置”来重置已更改的属性。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l23"
+    },
+    {
+      "content": "选择两个连续的路径点后，您可以按住 右键 单击，然后转到“蒙版和形状路径”子菜单，将路径转换为开放/封闭路径。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l24"
+    },
+    {
+      "content": "通过使用 .aet 扩展名保存文件，可以将该项目用作无法覆盖保存的模板。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l25"
+    },
+    {
+      "content": "路径点将自动与参考线对齐，这有助于绘制准确的路径。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l26"
+    },
+    {
+      "content": "通过转到“图层 > 摄像机 > 基于 3D 视图生成摄像机”，从自定义 3D 视图创建摄像机。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l27"
+    },
+    {
+      "content": "按住 右键 单击图表编辑器中的任意位置，即可打开菜单，您可以在菜单中切换数值图表和速度图表。",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l28"
+    },
+    {
+      "content": "时间轴中有很多图层？请务必使用图层上方的搜索栏来快速找到属性。这也适用于隔离图层！",
+      "images": [],
+      "sender": "Steven Schweickert",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l29"
+    },
+    {
+      "content": "项目面板中的颜色标签功能简直颠覆了游戏规则！将“标签”列移动到最左侧。使用绿色表示可渲染合成，橙色表示预合成，红色表示其他所有合成，以便立即找到您需要的合成！",
+      "images": [],
+      "sender": "Thom van Vliet (Studio Rewind)",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l30"
+    },
+    {
+      "content": "在建立父级关系时，按住 Shift 可将图层与父图层的位置对齐并将其变换清零。",
+      "images": [],
+      "sender": "Victoria Nece",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l31"
+    },
+    {
+      "content": "渲染完成后，立即将文件导入回项目。将项目的“输出模块”行从“渲染队列”拖动到“项目”面板中。",
+      "images": [],
+      "sender": "Warren Heaton",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l32"
+    },
+    {
+      "content": "使用句号快速设置合成长度或跳转到特定时间码！例如，输入“10.”（带一个句号）表示 10 秒；输入“2..”（带两个句号）表示 2 分钟。每个句号代表下一个更高的时间单位。",
+      "images": [],
+      "sender": "Yoan Boisjoli",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l33"
+    },
+    {
+      "content": "“Ctrl-`”（反引号）将展开所选图层的所有属性。这是浏览所有属性的最佳方式，而不是逐个展开。",
+      "images": [],
+      "sender": "songz",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l34"
+    },
+    {
+      "content": "按住 Alt 单击图层的蒙版路径将快速选择所有点，这样可以更轻松地移动整个蒙版。",
+      "images": [],
+      "sender": "songz",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l35"
+    },
+    {
+      "content": "通过从“合成”面板工具栏底部启用“草稿 3D”模式，实时与高级 3D 场景进行交互。",
+      "images": [],
+      "sender": "David Arbor",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l36"
+    },
+    {
+      "content": "您可以为默认情况下没有快捷键的菜单项（例如“在基本图形中打开”）分配键盘快捷键。前往“编辑 > 键盘快捷键”，然后搜索要自定义的命令。",
+      "images": [],
+      "sender": "Matthew Law",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l37"
+    },
+    {
+      "content": "使用“COMMAND+OPTION+A”可选择所有可见属性，而无需逐个单击。",
+      "images": [],
+      "sender": "Reshad Malekzai",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l38"
+    },
+    {
+      "content": "使用“基本属性”不仅会改变您处理动态作品的方式，还会使不可避免进行修改时更具灵活性。“基本属性”有助于增强合成效果。",
+      "images": [],
+      "sender": "Matthew Sienzant",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l39"
+    },
+    {
+      "content": "创建一个标记并点击“OPTION + *（数字小键盘）”，立即打开“标记设置”对话框。",
+      "images": [],
+      "sender": "Rob Barrett",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l40"
+    },
+    {
+      "content": "使用“Ctrl-Alt-Y”创建调整图层，然后应用效果来影响调整图层下方的所有内容。",
+      "images": [],
+      "sender": "Adeyemi Adetula",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l41"
+    },
+    {
+      "content": "使用“Ctrl-R”切换合成标尺，然后拖出参考线！要显示/隐藏参考线，可以按“Ctrl-;”（分号）。要获得更精确的值，可以按住 右键 单击参考线，然后选择“编辑”！",
+      "images": [],
+      "sender": "Andrew Walker",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l42"
+    },
+    {
+      "content": "您可以使用分配的键盘快捷键来运行常用的脚本。方法是前往“编辑”>“键盘快捷键”，然后在搜索栏中输入“脚本”。",
+      "images": [],
+      "sender": "Arthur Bobrovsky",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l43"
+    },
+    {
+      "content": "误放了常用的项目文件？创建一个包含常用文件和文件夹的模板项目。前往“首选项 > 新建项目 > 新建项目加载模板”，将其设置为默认新项目。",
+      "images": [],
+      "sender": "Ben Ang",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l44"
+    },
+    {
+      "content": "在预览面板中调整分辨率和跳过的帧数，可实现更快的回放！",
+      "images": [],
+      "sender": "Bluebell",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l45"
+    },
+    {
+      "content": "是否需要移动双节点摄像机？尝试将它设置为空对象的父级！",
+      "images": [],
+      "sender": "Bluebell",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l46"
+    },
+    {
+      "content": "使用“J”和“K”键在关键帧和标记之间导航！按住 Shift 可将导航限制在仅选定的图层和属性。",
+      "images": [],
+      "sender": "Bluebell",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l47"
+    },
+    {
+      "content": "无需打开“合成设置”对话框即可裁剪合成。绘制一个“目标区域”（可从“合成”面板工具栏访问此工具），然后转到“合成”>“裁剪合成到目标区域”。",
+      "images": [],
+      "sender": "Chris Abbas",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l48"
+    },
+    {
+      "content": "在图层上绘制蒙版时，按住模式名称的首字母即可设置蒙版模式。例如，按住“N”即可将模式设置为“无”，按住“S”可将模式设置为“去除”，不一而足。",
+      "images": [],
+      "sender": "Chris Zwar",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l49"
+    },
+    {
+      "content": "如果您使用的是 RAW 视频文件，您可以通过单击“解释素材”设置中的“更多选项”来访问高级图像处理选项。",
+      "images": [],
+      "sender": "Chris Zwar",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l50"
+    },
+    {
+      "content": "快速获取前后对比。“Shift-F5”可拍摄合成快照，然后可使用“F5”重新调用它。按住 Alt 单击合成面板下方的眼球图标，即可使用“差异”混合模式显示快照！",
+      "images": [],
+      "sender": "David Arbor",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l51"
+    },
+    {
+      "content": "您是否知道可以给形状图层添加蒙版？单击顶部工具栏中的“工具创建蒙版”按钮（位于填充颜色左侧）。",
+      "images": [],
+      "sender": "David Arbor",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l52"
+    },
+    {
+      "content": "要快速从主合成移动到预合成，或是反向操作，点击“Tab”以使用迷你流程图。",
+      "images": [],
+      "sender": "Denis Karpovich",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l53"
+    },
+    {
+      "content": "要设置位置/缩放/旋转/不透明度关键帧，可按住“Shift-Alt-P/S/R/T”。",
+      "images": [],
+      "sender": "Denis Karpovich",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l54"
+    },
+    {
+      "content": "虽然是老生常谈，但请记住使用“Ctrl-S”来保存工作，避免浪费时间。",
+      "images": [],
+      "sender": "Dmytro Korolkov",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l55"
+    },
+    {
+      "content": "您可以通过按住 Shift，然后双击椭圆或矩形形状工具来创建对称形状。",
+      "images": [],
+      "sender": "Eran Stern",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l56"
+    },
+    {
+      "content": "您可以单击并拖动时间轴中的任意色块/色板，以便使用不同的色相循环切换。上下拖动可以控制饱和度。",
+      "images": [],
+      "sender": "Eran Stern",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l57"
+    },
+    {
+      "content": "要替换时间轴中选定的图层，请按住 Alt 并将资源从“项目”面板拖到图层上！",
+      "images": [],
+      "sender": "Ethan Candelario",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l58"
+    },
+    {
+      "content": "您是否知道可以将“蒙版路径”复制并粘贴到任意图层的“位置”属性中？这样就可以将蒙版路径用作该图层的“位置”路径，从而获得更大的灵活性并进行更具创意的控制！",
+      "images": [],
+      "sender": "Gerry Rufman",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l59"
+    },
+    {
+      "content": "按住“Ctrl-向上箭头”或“Ctrl-向下箭头”键，即可在时间轴中的图层堆栈之间导航。处理大量形状图层时，此功能十分实用！",
+      "images": [],
+      "sender": "Ian Flaig",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l60"
+    },
+    {
+      "content": "您可以在预合成中调整任何内容，并在主合成中实时查看更改。激活“合成”面板后，单击“视图 > 与新锁定的查看器分开”即可在主合成旁边打开第二个锁定合成！",
+      "images": [],
+      "sender": "Javich Saenz Ituarte",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l61"
+    },
+    {
+      "content": "即使在 32 位合成中，您也可以将颜色读数更改为 0-255！单击信息面板中的汉堡菜单，然后选择所需的方法。",
+      "images": [],
+      "sender": "JC Tecklenburg",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l62"
+    },
+    {
+      "content": "要快速反转任何关键帧动画，请使用“Ctrl-C”复制关键帧，然后使用“Ctrl-Shift+V”（或“编辑”>“粘贴反向关键帧”），以反向粘贴关键帧！",
+      "images": [],
+      "sender": "John Colombo",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l63"
+    },
+    {
+      "content": "双击“属性”面板或“效果控件”面板中的属性名称将在时间轴中显示该属性。",
+      "images": [],
+      "sender": "John Colombo",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l64"
+    },
+    {
+      "content": "要快速为图层、效果、形状或人偶控点中的任何可设置关键帧的点创建新的空对象控制器，可以选择“图层 > 创建 > 位置点的空对象控制器”，或者按住 右键 单击图层并选择“创建 > 关键帧助手”。",
+      "images": [],
+      "sender": "John Colombo",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l65"
+    },
+    {
+      "content": "您可以通过按住 右键 单击父级并选择“选择子级”来选择父级图层的所有子图层。",
+      "images": [],
+      "sender": "John Colombo",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l66"
+    },
+    {
+      "content": "在渲染队列中使用文件名和位置模板！自动设置渲染位置和文件的输出命名彻底改变了我的工作流程。基本上设置完成后就可以高枕无忧了。",
+      "images": [],
+      "sender": "Kyle Harter",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l67"
+    },
+    {
+      "content": "“Ctrl-Alt-Shift-T”会在“合成”面板的中心自动创建一个新的文本图层。",
+      "images": [],
+      "sender": "Laura Porat",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l68"
+    },
+    {
+      "content": "参考线图层不会显示在渲染图和父级合成图中，非常适合在预合成中使用参考图层！按住 右键 单击任意图层，然后选择“参考线图层”。",
+      "images": [],
+      "sender": "Lyra Rebane",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l69"
+    },
+    {
+      "content": "如果图层开关或混合模式在时间轴中可见，可以按“F4”在其间切换。如果两者都处于活动状态，则可以成组显示或隐藏它们！",
+      "images": [],
+      "sender": "Martin Kovachev",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l70"
+    },
+    {
+      "content": "要在“信息”面板中显示两个关键帧之间的时长，可以按住 Alt 单击第一个关键帧，然后单击第二个关键帧。",
+      "images": [],
+      "sender": "Martin Speidel",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l71"
+    },
+    {
+      "content": "运动追踪出现问题？试试 Mocha AE，这是一款强大的平面追踪器，可以在移动和改变形状时遵循一定的模式。选择剪辑，然后前往“动画 > 在 Boris FX Mocha 中追踪”。",
+      "images": [],
+      "sender": "Mary Poplin",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l72"
+    },
+    {
+      "content": "按“Ctrl-D”复制图层或“Ctrl-Shift-D”在当前时间分割图层。",
+      "images": [],
+      "sender": "Matthew Creed",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l73"
+    },
+    {
+      "content": "按“Ctrl-Shift-C”可快速预合成选定的图层。",
+      "images": [],
+      "sender": "Matthew Creed",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l74"
+    },
+    {
+      "content": "使用“Page Up”和“Page Down”一次移动一帧，或使用“Shift-Page Up”和“Shift-Page Down”以 10 帧为增量进行移动。",
+      "images": [],
+      "sender": "Matthew Creed",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l75"
+    },
+    {
+      "content": "按“U”可显示时间轴上的所有关键帧。按“UU”可显示所有已根据默认设置调整的属性。",
+      "images": [],
+      "sender": "Matthew Creed",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l76"
+    },
+    {
+      "content": "您可以使用“+”、“-”、“*”和“/”字符在属性字段中进行基本的数学运算。要将图层的比例加倍，只需在当前值后添加“*2”即可。这适用于时间轴和“属性”面板中的所有数字属性。",
+      "images": [],
+      "sender": "Matthew Law",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l77"
+    },
+    {
+      "content": "在小屏幕上工作？使不需要的面板浮动，然后使用键盘快捷键在之前的位置重新打开它们。“Ctrl-1”用于工具栏；“Ctrl-0”用于项目面板，不一而足。",
+      "images": [],
+      "sender": "Matthew Law",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l78"
+    },
+    {
+      "content": "按住 Shift 单击“效果控件”面板顶部显示“合成”和“图层”名称的区域，将会有惊喜。",
+      "images": [],
+      "sender": "Matthew Law",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l79"
+    },
+    {
+      "content": "您可以通过按住 Alt 单击“项目”面板底部的按钮来快速循环切换色位深度。无需进入“项目设置”对话框。",
+      "images": [],
+      "sender": "Matthew Law",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l80"
+    },
+    {
+      "content": "帮助菜单实际上应该被称为“实用”菜单，因为那里面的内容远不止故障排除支持。",
+      "images": [],
+      "sender": "Matthew Law",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l81"
+    },
+    {
+      "content": "合成中的“放大率”值决定了使用箭头键或 Shift+箭头键时图层的移动幅度。放大倍数越大，移动值就越小，也越精确。",
+      "images": [],
+      "sender": "Max Spreen",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l82"
+    },
+    {
+      "content": "通过按“Shift+Esc”，可以在主合成和预合成之间快速切换。这将“在当前合成和上次访问的合成之间切换”。",
+      "images": [],
+      "sender": "Max Spreen",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l83"
+    },
+    {
+      "content": "选择“时间轴”面板后，按“Ctrl + Shift + W”可关闭所有打开的合成。",
+      "images": [],
+      "sender": "Megan Friesth",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l84"
+    },
+    {
+      "content": "要将锚点置于选定图层的中心，请按住 Ctrl 并双击“锚点（向后平移）”工具。",
+      "images": [],
+      "sender": "Megan Friesth",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l85"
+    },
+    {
+      "content": "如果您在“合成”面板中选择了某个图层并想在时间轴中快速找到它，请使用键盘快捷键“X”。",
+      "images": [],
+      "sender": "Megan Friesth",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l86"
+    },
+    {
+      "content": "通过按住 Alt 拖动图层标记，快速为图层标记添加持续时间。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l87"
+    },
+    {
+      "content": "您可以通过在图层末尾按住 Alt 拖动来快速拉伸图层的时间。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l88"
+    },
+    {
+      "content": "如果您想要分形杂色完美环绕 CC 球体（或任何其他球形失真效果），请尝试“VR 分形杂色”！",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l89"
+    },
+    {
+      "content": "您是否知道可以在 After Effects 之外对颜色进行采样？在吸管处于活动状态时，按下 Enter 并将其置于想要采集的颜色上。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l90"
+    },
+    {
+      "content": "After Effects 提供示波器功能，可帮助您了解颜色。您可以通过“窗口 > Lumetri 范围”访问它们，或通过“窗口 > 工作区 > 颜色”启动颜色工作区。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l91"
+    },
+    {
+      "content": "当您只想查看某些时间轴属性时，请选择这些属性并按“SS”（单独选择）来清理界面。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l92"
+    },
+    {
+      "content": "基本属性可让您从主合成中控制预合成的元素。（您还可以创建具有不同变体的副本，该功能非常强大！）",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l93"
+    },
+    {
+      "content": "要在整个位置动画中保持一致的速度，可选择位置关键帧，按住 右键 单击，然后启用“漂浮穿梭时间”。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l94"
+    },
+    {
+      "content": "如果渐变或模糊中出现条带，请创建一个 50% 灰色图层，添加“杂色”效果并将其值设置为 100%，然后将图层的不透明度设置为较低的值，例如 5%。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l95"
+    },
+    {
+      "content": "立即站起身来进行伸展；活动一下身体有助于激发创意思维！下次等待渲染的时候，或许也可以散散步。",
+      "images": [],
+      "sender": "Michael Szalapski",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l96"
+    },
+    {
+      "content": "如果您需要让图层永远旋转，请将表达式“time * 100”添加到其“旋转”属性中。增大或减小乘数即可更改速度。适用于任何属性！",
+      "images": [],
+      "sender": "Michelle Higa Fox",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l97"
+    },
+    {
+      "content": "使用表达式“loopOut(",
+      "images": [],
+      "sender": "After Effects",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l98"
+    },
+    {
+      "content": "使用“index”作为表达式变量，为图层添加变体。它始终返回图层的顺序号作为值。您还可以使用“index-1”或“index+1”来引用上面或下面的图层。",
+      "images": [],
+      "sender": "Michelle Higa Fox",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l99"
+    },
+    {
+      "content": "按“U”可显示图层上的任何关键帧。按“UU”（快速连续）可显示任何已修改的属性，即使尚未对它们设置关键帧！",
+      "images": [],
+      "sender": "Michelle Higa Fox",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l100"
+    },
+    {
+      "content": "按下“EE”（快速连续）可显示所选图层上的任何表达式。",
+      "images": [],
+      "sender": "Michelle Higa Fox",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l101"
+    },
+    {
+      "content": "要在项目中的帧编号和时间码之间快速切换，请按住 Ctrl 单击时间轴左上角的当前时间显示。",
+      "images": [],
+      "sender": "Michelle Higa Fox",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l102"
+    },
+    {
+      "content": "通过选择所有图层并点击“Ctrl-Alt-B”，将工作区域设置为所有图层的精确持续时间。您也可以点击“Ctrl-Shift-X”来“将合成修剪至工作区域”。",
+      "images": [],
+      "sender": "Michelle Higa Fox",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l103"
+    },
+    {
+      "content": "您可以将表达式链接到以 .jsx 文件形式保存的库。",
+      "images": [],
+      "sender": "Mohamed Shnaishn",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l104"
+    },
+    {
+      "content": "您可以使用“注释”列为图层添加注释。您是否知道可以重命名？按住 右键 单击，然后选择“重命名此项”。一些有用的示例包括“场景”、“镜头”或“角色”。",
+      "images": [],
+      "sender": "Nic Dean",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l105"
+    },
+    {
+      "content": "您可以在“项目”面板中按住 右键 单击，然后选择“解释素材 > 主要”来轻松循环播放素材。然后，转到“其他选项”部分，并将“循环 1 次”更改为所需的循环次数。",
+      "images": [],
+      "sender": "Nic Dean",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l106"
+    },
+    {
+      "content": "生成随机值的表达式（例如“wiggle()”）需要一个种子值；默认情况下是图层索引。为了避免在上下移动图层时更改此值，请在表达式顶部添加“seedRandom(numHere)”。",
+      "images": [],
+      "sender": "Noah Hornstein",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l107"
+    },
+    {
+      "content": "按下波浪号 (~) 键可最大化鼠标光标下的面板。再次按下波浪号键可将面板还原到先前的大小。",
+      "images": [],
+      "sender": "Patrick Worrell",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l108"
+    },
+    {
+      "content": "在图表编辑器中，您可以单击并拖动两个关键帧之间的曲线，以便来调整曲线和贝塞尔手柄。",
+      "images": [],
+      "sender": "Paul Conigliaro",
+      "sender_id": "2779575721",
+      "poke": false,
+      "picked": false,
+      "timestamp": "2026-02-12 18:00:00",
+      "bottle_id": "l109"
+    }
+  ],
+  "user_list": {},
+  "next_local_id": 110
+}
